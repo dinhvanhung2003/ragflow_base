@@ -1,0 +1,117 @@
+services:
+    es01:
+        image: elasticsearch:8.11.3
+        container_name: ragflow-es-shared
+        environment:
+            - node.name=es01
+            - ELASTIC_PASSWORD=infini_rag_flow
+            - ES_JAVA_OPTS=-Xms512m -Xmx512m
+            - bootstrap.memory_lock=false
+            - discovery.type=single-node
+            - xpack.security.enabled=true
+            - xpack.security.http.ssl.enabled=false
+            - xpack.security.transport.ssl.enabled=false
+            - cluster.routing.allocation.disk.watermark.low=5gb
+            - cluster.routing.allocation.disk.watermark.high=3gb
+            - cluster.routing.allocation.disk.watermark.flood_stage=2gb
+        ports:
+            - "1200:9200"
+        volumes:
+            - esdata01:/usr/share/elasticsearch/data
+        healthcheck:
+            test: ["CMD-SHELL", "curl -u elastic:infini_rag_flow http://localhost:9200"]
+            interval: 10s
+            timeout: 10s
+            retries: 120
+        restart: unless-stopped
+        networks:
+            - ragflow-shared-network
+
+    mysql:
+        image: mysql:8.0.39
+        container_name: ragflow-mysql-shared
+        environment:
+            - MYSQL_ROOT_PASSWORD=infini_rag_flow
+            - MYSQL_DATABASE=rag_flow
+        command:
+            --max_connections=1000
+            --character-set-server=utf8mb4
+            --collation-server=utf8mb4_unicode_ci
+            --default-authentication-plugin=mysql_native_password
+            --tls_version="TLSv1.2,TLSv1.3"
+            --binlog_expire_logs_seconds=604800
+        ports:
+            - "5455:3306"
+        volumes:
+            - mysql_data:/var/lib/mysql
+        healthcheck:
+            test: ["CMD", "mysqladmin" ,"ping", "-uroot", "-pinfini_rag_flow"]
+            interval: 10s
+            timeout: 10s
+            retries: 120
+        restart: unless-stopped
+        networks:
+            - ragflow-shared-network
+
+    minio:
+        image: quay.io/minio/minio:RELEASE.2025-06-13T11-33-47Z
+        container_name: ragflow-minio-shared
+        command: ["server", "--console-address", ":9001", "/data"]
+        environment:
+            - MINIO_ROOT_USER=rag_flow
+            - MINIO_ROOT_PASSWORD=infini_rag_flow
+        ports:
+            - "9000:9000"
+            - "9001:9001"
+        volumes:
+            - minio_data:/data
+        healthcheck:
+            test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+            interval: 10s
+            timeout: 10s
+            retries: 120
+        restart: unless-stopped
+        networks:
+            - ragflow-shared-network
+
+    redis:
+        image: valkey/valkey:8
+        container_name: ragflow-redis-shared
+        command: ["redis-server", "--requirepass", "infini_rag_flow", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
+        ports:
+            - "6379:6379"
+        volumes:
+            - redis_data:/data
+        healthcheck:
+            test: ["CMD", "redis-cli", "-a", "infini_rag_flow", "ping"]
+            interval: 10s
+            timeout: 10s
+            retries: 120
+        restart: unless-stopped
+        networks:
+            - ragflow-shared-network
+
+    tei-cpu:
+        image: infiniflow/text-embeddings-inference:cpu-1.8
+        container_name: ragflow-tei-shared
+        ports:
+            - "6380:80"
+        command: ["--model-id", "thehosy/vi-roberta-base-qa-embedding", "--auto-truncate"]
+        restart: unless-stopped
+        networks:
+            - ragflow-shared-network
+
+volumes:
+    esdata01:
+        driver: local
+    mysql_data:
+        driver: local
+    minio_data:
+        driver: local
+    redis_data:
+        driver: local
+
+networks:
+    ragflow-shared-network:
+        name: ragflow-shared-network
+        driver: bridge

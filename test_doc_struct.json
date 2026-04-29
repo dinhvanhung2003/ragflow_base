@@ -1,0 +1,1760 @@
+{
+  "law_id": 6915,
+  "title": "Luật Đấu thầu 2005",
+  "friendly_url": "Luật đấu thầu 2005 61/2005/QH11",
+  "document_number": "61/2005/QH11",
+  "law_type": "Luật",
+  "law_type_id": 10,
+  "law_field": "Xây dựng - Đô thị",
+  "law_fields_json": [
+    {
+      "LawFieldUrl": "/xay-dung-do-thi.html",
+      "Field_Value": 0,
+      "FieldValueSelected": 0,
+      "Field_ID": 20,
+      "Field_Name": "Xây dựng - Đô thị",
+      "Field_NameEN": "Construction – Urban Planning",
+      "Field_Group": 2,
+      "Created": null,
+      "Parent_ID": 2900,
+      "Field_Sort": null,
+      "EntityState": 1,
+      "EntityKey": null
+    }
+  ],
+  "field_ids_json": "[20]",
+  "organ": "Quốc hội",
+  "organ_ids_json": [
+    170
+  ],
+  "signer": "Nguyễn Văn An",
+  "signer_ids_json": [
+    485
+  ],
+  "issue_date": "2005-11-29",
+  "issue_date_text": "29/11/2005",
+  "effective_date": "2006-04-01",
+  "effective_date_text": "Đã biết",
+  "effectless_date": "2014-07-01",
+  "effectless_date_text": "Đã biết",
+  "gazette_date": "2006-02-16",
+  "gazette_date_text": "16/02/2006",
+  "gazette_number": "Từ số 31 đến số 32",
+  "effect_status": 2,
+  "effect_status_text": "Có hiệu lực: Đã biết",
+  "tinh_trang_text": "Đã biết",
+  "effect_note": "",
+  "keyword": "LuậtQuốc hội,Luật đấu thầu,Hoạt động đấu thầu,Vốn Nhà nước,Hồ sơ mời thầu,61/2005/QH11,Xây dựng - Đô thị",
+  "language": "VN",
+  "is_complete": 1,
+  "is_translated": 1,
+  "is_has_scan": 1,
+  "is_muc_luc_vn": 1,
+  "is_muc_luc_en": 1,
+  "has_download_vn": 1,
+  "has_download_en": 1,
+  "has_download_pdf_or_original": 1,
+  "document_url": "/van-ban/Luat-dau-thau-2005-61-2005-QH11-6915.html",
+  "document_url_tvpl": "https://thuvienphapluat.vn/van-ban/Xay-dung-Do-thi/Luat-dau-thau-2005-61-2005-QH11-6915.aspx",
+  "law_id_vn": 6915,
+  "law_id_en": 72459,
+  "content_text_path": "text/0006/6915.txt.gz",
+  "outline_json": [
+    {
+      "role": "chapter",
+      "anchor": "chuong_1",
+      "text": "Chương 1",
+      "block_index": 8,
+      "start_char": 498,
+      "heading_end_char": 506,
+      "depth": 2,
+      "end_char": 506
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_1_name",
+      "text": "NHỮNG QUY ĐỊNH CHUNG",
+      "block_index": 9,
+      "start_char": 507,
+      "heading_end_char": 527,
+      "depth": 2,
+      "end_char": 23157
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_1",
+      "text": "Điều 1. Phạm vi điều chỉnh",
+      "block_index": 10,
+      "start_char": 528,
+      "heading_end_char": 554,
+      "depth": 5,
+      "end_char": 1623
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_2",
+      "text": "Điều 2. Đối tượng áp dụng",
+      "block_index": 20,
+      "start_char": 1624,
+      "heading_end_char": 1649,
+      "depth": 5,
+      "end_char": 1997
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_3",
+      "text": "Điều 3. Áp dụng Luật đấu thầu, pháp luật có liên quan, điều ước quốc\ntế, thỏa thuận quốc tế",
+      "block_index": 24,
+      "start_char": 1998,
+      "heading_end_char": 2089,
+      "depth": 5,
+      "end_char": 2590
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_4",
+      "text": "Điều 4. Giải thích từ ngữ",
+      "block_index": 28,
+      "start_char": 2591,
+      "heading_end_char": 2616,
+      "depth": 5,
+      "end_char": 10280
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_5",
+      "text": "Điều 5.\nThông tin về đấu thầu",
+      "block_index": 72,
+      "start_char": 10281,
+      "heading_end_char": 10310,
+      "depth": 5,
+      "end_char": 11122
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_6",
+      "text": "Điều 6. Kế hoạch đấu thầu",
+      "block_index": 84,
+      "start_char": 11123,
+      "heading_end_char": 11148,
+      "depth": 5,
+      "end_char": 12414
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_7",
+      "text": "Điều 7. Tư cách hợp lệ của nhà thầu là tổ chức",
+      "block_index": 96,
+      "start_char": 12415,
+      "heading_end_char": 12461,
+      "depth": 5,
+      "end_char": 13092
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_8",
+      "text": "Điều 8. Tư\ncách hợp lệ của nhà thầu là cá nhân",
+      "block_index": 101,
+      "start_char": 13093,
+      "heading_end_char": 13139,
+      "depth": 5,
+      "end_char": 13440
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_9",
+      "text": "Điều 9. Yêu\ncầu đối với bên mời thầu và tổ chuyên gia đấu thầu",
+      "block_index": 106,
+      "start_char": 13441,
+      "heading_end_char": 13503,
+      "depth": 5,
+      "end_char": 15114
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_10",
+      "text": "Điều 10. Điều kiện tham gia đấu thầu đối với một gói thầu",
+      "block_index": 119,
+      "start_char": 15115,
+      "heading_end_char": 15172,
+      "depth": 5,
+      "end_char": 15817
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_11",
+      "text": "Điều 11. Bảo đảm cạnh tranh trong đấu thầu",
+      "block_index": 125,
+      "start_char": 15818,
+      "heading_end_char": 15860,
+      "depth": 5,
+      "end_char": 17032
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_12",
+      "text": "Điều 12. Các hành vi bị cấm trong đấu thầu",
+      "block_index": 133,
+      "start_char": 17033,
+      "heading_end_char": 17075,
+      "depth": 5,
+      "end_char": 20716
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_13",
+      "text": "Điều 13. Đấu thầu quốc tế",
+      "block_index": 157,
+      "start_char": 20717,
+      "heading_end_char": 20742,
+      "depth": 5,
+      "end_char": 21561
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_14",
+      "text": "Điều 14. Ưu đãi trong đấu thầu quốc tế",
+      "block_index": 164,
+      "start_char": 21562,
+      "heading_end_char": 21600,
+      "depth": 5,
+      "end_char": 22164
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_15",
+      "text": "Điều 15. Đồng tiền dự thầu",
+      "block_index": 170,
+      "start_char": 22165,
+      "heading_end_char": 22191,
+      "depth": 5,
+      "end_char": 22566
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_16",
+      "text": "Điều 16. Ngôn ngữ trong đấu thầu",
+      "block_index": 174,
+      "start_char": 22567,
+      "heading_end_char": 22599,
+      "depth": 5,
+      "end_char": 22805
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_17",
+      "text": "Điều 17. Chi phí trong đấu thầu",
+      "block_index": 176,
+      "start_char": 22806,
+      "heading_end_char": 22837,
+      "depth": 5,
+      "end_char": 23157
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_2",
+      "text": "Chương 2",
+      "block_index": 181,
+      "start_char": 23158,
+      "heading_end_char": 23166,
+      "depth": 2,
+      "end_char": 23166
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_2",
+      "text": "LỰA CHỌN NHÀ\nTHẦU",
+      "block_index": 182,
+      "start_char": 23167,
+      "heading_end_char": 23184,
+      "depth": 2,
+      "end_char": 47274
+    },
+    {
+      "role": "section",
+      "anchor": "muc_1",
+      "text": "Mục 1: HÌNH THỨC LỰA CHỌN NHÀ THẦU",
+      "block_index": 183,
+      "start_char": 23185,
+      "heading_end_char": 23219,
+      "depth": 3,
+      "end_char": 28224
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_18",
+      "text": "Điều 18. Đấu thầu rộng rãi",
+      "block_index": 184,
+      "start_char": 23220,
+      "heading_end_char": 23246,
+      "depth": 5,
+      "end_char": 23954
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_19",
+      "text": "Điều 19. Đấu thầu hạn chế",
+      "block_index": 187,
+      "start_char": 23955,
+      "heading_end_char": 23980,
+      "depth": 5,
+      "end_char": 24628
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_20",
+      "text": "Điều 20. Chỉ định thầu",
+      "block_index": 192,
+      "start_char": 24629,
+      "heading_end_char": 24651,
+      "depth": 5,
+      "end_char": 26330
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_21",
+      "text": "Điều 21. Mua sắm trực tiếp",
+      "block_index": 201,
+      "start_char": 26331,
+      "heading_end_char": 26357,
+      "depth": 5,
+      "end_char": 26905
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_22",
+      "text": "Điều 22. Chào hàng cạnh tranh trong mua sắm hàng hóa",
+      "block_index": 206,
+      "start_char": 26906,
+      "heading_end_char": 26958,
+      "depth": 5,
+      "end_char": 27489
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_23",
+      "text": "Điều 23. Tự thực hiện",
+      "block_index": 211,
+      "start_char": 27490,
+      "heading_end_char": 27511,
+      "depth": 5,
+      "end_char": 27870
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_24",
+      "text": "Điều 24. Lựa chọn nhà thầu trong trường hợp đặc biệt",
+      "block_index": 214,
+      "start_char": 27871,
+      "heading_end_char": 27923,
+      "depth": 5,
+      "end_char": 28224
+    },
+    {
+      "role": "section",
+      "anchor": "muc_2",
+      "text": "Mục 2: QUY ĐỊNH CHUNG VỀ ĐẤU THẦU",
+      "block_index": 216,
+      "start_char": 28225,
+      "heading_end_char": 28258,
+      "depth": 3,
+      "end_char": 36828
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_25",
+      "text": "Điều 25. Điều kiện phát hành hồ sơ mời thầu",
+      "block_index": 217,
+      "start_char": 28259,
+      "heading_end_char": 28302,
+      "depth": 5,
+      "end_char": 28557
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_26",
+      "text": "Điều 26.\nPhương thức đấu thầu",
+      "block_index": 222,
+      "start_char": 28558,
+      "heading_end_char": 28587,
+      "depth": 5,
+      "end_char": 30243
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_27",
+      "text": "Điều 27. Bảo đảm dự thầu",
+      "block_index": 228,
+      "start_char": 30244,
+      "heading_end_char": 30268,
+      "depth": 5,
+      "end_char": 32057
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_28",
+      "text": "Điều 28. Nguyên tắc đánh giá hồ sơ dự thầu",
+      "block_index": 238,
+      "start_char": 32058,
+      "heading_end_char": 32100,
+      "depth": 5,
+      "end_char": 32589
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_29",
+      "text": "Điều 29. Phương pháp đánh giá hồ sơ dự thầu",
+      "block_index": 242,
+      "start_char": 32590,
+      "heading_end_char": 32633,
+      "depth": 5,
+      "end_char": 34914
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_30",
+      "text": "Điều 30. Đấu thầu qua mạng",
+      "block_index": 249,
+      "start_char": 34915,
+      "heading_end_char": 34941,
+      "depth": 5,
+      "end_char": 35348
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_31",
+      "text": "Điều 31. Quy định về thời gian trong đấu thầu",
+      "block_index": 252,
+      "start_char": 35349,
+      "heading_end_char": 35394,
+      "depth": 5,
+      "end_char": 36828
+    },
+    {
+      "role": "section",
+      "anchor": "muc_3",
+      "text": "Mục 3: TRÌNH TỰ THỰC HIỆN ĐẤU THẦU",
+      "block_index": 260,
+      "start_char": 36829,
+      "heading_end_char": 36863,
+      "depth": 3,
+      "end_char": 45391
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_32",
+      "text": "Điều 32. Chuẩn bị đấu thầu",
+      "block_index": 261,
+      "start_char": 36864,
+      "heading_end_char": 36890,
+      "depth": 5,
+      "end_char": 39073
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_33",
+      "text": "Điều 33. Tổ chức đấu thầu",
+      "block_index": 279,
+      "start_char": 39074,
+      "heading_end_char": 39099,
+      "depth": 5,
+      "end_char": 40035
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_34",
+      "text": "Điều 34. Làm rõ hồ sơ mời thầu",
+      "block_index": 288,
+      "start_char": 40036,
+      "heading_end_char": 40066,
+      "depth": 5,
+      "end_char": 40717
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_35",
+      "text": "Điều 35. Trình tự đánh giá hồ sơ dự thầu",
+      "block_index": 294,
+      "start_char": 40718,
+      "heading_end_char": 40758,
+      "depth": 5,
+      "end_char": 41471
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_36",
+      "text": "Điều 36. Làm rõ hồ sơ dự thầu",
+      "block_index": 299,
+      "start_char": 41472,
+      "heading_end_char": 41501,
+      "depth": 5,
+      "end_char": 42109
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_37",
+      "text": "Điều 37. Xét duyệt trúng thầu đối với đấu thầu cung cấp dịch vụ tư vấn",
+      "block_index": 303,
+      "start_char": 42110,
+      "heading_end_char": 42180,
+      "depth": 5,
+      "end_char": 42627
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_38",
+      "text": "Điều 38. Xét duyệt trúng thầu đối với đấu thầu mua sắm hàng hóa, xây\nlắp và EPC",
+      "block_index": 309,
+      "start_char": 42628,
+      "heading_end_char": 42707,
+      "depth": 5,
+      "end_char": 43172
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_39",
+      "text": "Điều 39. Trình duyệt và thẩm định kết quả đấu thầu",
+      "block_index": 316,
+      "start_char": 43173,
+      "heading_end_char": 43223,
+      "depth": 5,
+      "end_char": 43577
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_40",
+      "text": "Điều 40. Phê duyệt kết quả đấu thầu",
+      "block_index": 319,
+      "start_char": 43578,
+      "heading_end_char": 43613,
+      "depth": 5,
+      "end_char": 44217
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_41",
+      "text": "Điều 41. Thông báo kết quả đấu thầu",
+      "block_index": 328,
+      "start_char": 44218,
+      "heading_end_char": 44253,
+      "depth": 5,
+      "end_char": 44481
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_42",
+      "text": "Điều 42.\nThương thảo, hoàn thiện hợp đồng và ký kết hợp đồng",
+      "block_index": 331,
+      "start_char": 44482,
+      "heading_end_char": 44542,
+      "depth": 5,
+      "end_char": 45391
+    },
+    {
+      "role": "section",
+      "anchor": "muc_4",
+      "text": "Mục 4: HỦY ĐẤU THẦU VÀ LOẠI BỎ HỒ SƠ DỰ THẦU",
+      "block_index": 340,
+      "start_char": 45392,
+      "heading_end_char": 45436,
+      "depth": 3,
+      "end_char": 47274
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_43",
+      "text": "Điều 43. Hủy đấu thầu",
+      "block_index": 341,
+      "start_char": 45437,
+      "heading_end_char": 45458,
+      "depth": 5,
+      "end_char": 46001
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_44",
+      "text": "Điều 44.\nTrách nhiệm tài chính khi huỷ đấu thầu",
+      "block_index": 348,
+      "start_char": 46002,
+      "heading_end_char": 46049,
+      "depth": 5,
+      "end_char": 46797
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_45",
+      "text": "Điều 45. Loại\nbỏ hồ sơ dự thầu",
+      "block_index": 352,
+      "start_char": 46798,
+      "heading_end_char": 46828,
+      "depth": 5,
+      "end_char": 47274
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_3",
+      "text": "Chương 3",
+      "block_index": 358,
+      "start_char": 47275,
+      "heading_end_char": 47283,
+      "depth": 2,
+      "end_char": 47283
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_3",
+      "text": "HỢP ĐỒNG",
+      "block_index": 359,
+      "start_char": 47284,
+      "heading_end_char": 47292,
+      "depth": 2,
+      "end_char": 55157
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_46",
+      "text": "Điều 46.\nNguyên tắc xây dựng hợp đồng",
+      "block_index": 360,
+      "start_char": 47293,
+      "heading_end_char": 47330,
+      "depth": 5,
+      "end_char": 47847
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_47",
+      "text": "Điều 47. Nội dung của hợp đồng",
+      "block_index": 365,
+      "start_char": 47848,
+      "heading_end_char": 47878,
+      "depth": 5,
+      "end_char": 48353
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_48",
+      "text": "Điều 48. Hình thức hợp đồng",
+      "block_index": 379,
+      "start_char": 48354,
+      "heading_end_char": 48381,
+      "depth": 5,
+      "end_char": 48495
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_49",
+      "text": "Điều 49. Hình thức trọn gói",
+      "block_index": 384,
+      "start_char": 48496,
+      "heading_end_char": 48523,
+      "depth": 5,
+      "end_char": 48817
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_50",
+      "text": "Điều 50. Hình thức theo đơn giá",
+      "block_index": 387,
+      "start_char": 48818,
+      "heading_end_char": 48849,
+      "depth": 5,
+      "end_char": 49174
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_51",
+      "text": "Điều 51. Hình thức theo thời gian",
+      "block_index": 390,
+      "start_char": 49175,
+      "heading_end_char": 49208,
+      "depth": 5,
+      "end_char": 49575
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_52",
+      "text": "Điều 52. Hình thức theo tỷ lệ phần trăm",
+      "block_index": 393,
+      "start_char": 49576,
+      "heading_end_char": 49615,
+      "depth": 5,
+      "end_char": 49998
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_53",
+      "text": "Điều 53. Nhiều hợp đồng bộ phận trong một hợp đồng chung",
+      "block_index": 396,
+      "start_char": 49999,
+      "heading_end_char": 50055,
+      "depth": 5,
+      "end_char": 50263
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_54",
+      "text": "Điều 54. Ký kết hợp đồng",
+      "block_index": 398,
+      "start_char": 50264,
+      "heading_end_char": 50288,
+      "depth": 5,
+      "end_char": 50843
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_55",
+      "text": "Điều 55. Bảo đảm thực hiện hợp đồng",
+      "block_index": 407,
+      "start_char": 50844,
+      "heading_end_char": 50879,
+      "depth": 5,
+      "end_char": 51593
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_56",
+      "text": "Điều 56. Bảo hành",
+      "block_index": 412,
+      "start_char": 51594,
+      "heading_end_char": 51611,
+      "depth": 5,
+      "end_char": 51929
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_57",
+      "text": "Điều 57. Điều chỉnh hợp đồng",
+      "block_index": 415,
+      "start_char": 51930,
+      "heading_end_char": 51958,
+      "depth": 5,
+      "end_char": 53461
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_58",
+      "text": "Điều 58. Thanh toán hợp đồng",
+      "block_index": 422,
+      "start_char": 53462,
+      "heading_end_char": 53490,
+      "depth": 5,
+      "end_char": 53614
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_59",
+      "text": "Điều 59. Giám sát thực hiện, nghiệm thu, thanh lý hợp đồng",
+      "block_index": 424,
+      "start_char": 53615,
+      "heading_end_char": 53673,
+      "depth": 5,
+      "end_char": 55157
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_4",
+      "text": "Chương 4",
+      "block_index": 434,
+      "start_char": 55158,
+      "heading_end_char": 55166,
+      "depth": 2,
+      "end_char": 55166
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_4_name",
+      "text": "QUYỀN VÀ NGHĨA VỤ\nCỦA CÁC BÊN TRONG ĐẤU THẦU",
+      "block_index": 435,
+      "start_char": 55167,
+      "heading_end_char": 55211,
+      "depth": 2,
+      "end_char": 59596
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_60",
+      "text": "Điều 60. Trách nhiệm của người có thẩm quyền",
+      "block_index": 436,
+      "start_char": 55212,
+      "heading_end_char": 55256,
+      "depth": 5,
+      "end_char": 55683
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_61",
+      "text": "Điều 61.\nQuyền và nghĩa vụ của chủ đầu tư",
+      "block_index": 444,
+      "start_char": 55684,
+      "heading_end_char": 55725,
+      "depth": 5,
+      "end_char": 56850
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_62",
+      "text": "Điều 62.\nQuyền và nghĩa vụ của bên mời thầu",
+      "block_index": 457,
+      "start_char": 56851,
+      "heading_end_char": 56894,
+      "depth": 5,
+      "end_char": 57922
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_63",
+      "text": "Điều 63.\nQuyền và nghĩa vụ của tổ chuyên gia đấu thầu",
+      "block_index": 470,
+      "start_char": 57923,
+      "heading_end_char": 57976,
+      "depth": 5,
+      "end_char": 58500
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_64",
+      "text": "Điều 64.\nQuyền và nghĩa vụ của nhà thầu",
+      "block_index": 477,
+      "start_char": 58501,
+      "heading_end_char": 58540,
+      "depth": 5,
+      "end_char": 59085
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_65",
+      "text": "Điều 65.\nQuyền và nghĩa vụ của cơ quan, tổ chức thẩm định",
+      "block_index": 485,
+      "start_char": 59086,
+      "heading_end_char": 59143,
+      "depth": 5,
+      "end_char": 59596
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_5",
+      "text": "Chương 5",
+      "block_index": 492,
+      "start_char": 59597,
+      "heading_end_char": 59605,
+      "depth": 2,
+      "end_char": 59605
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_5",
+      "text": "QUẢN LÝ HOẠT ĐỘNG ĐẤU THẦU",
+      "block_index": 493,
+      "start_char": 59606,
+      "heading_end_char": 59632,
+      "depth": 2,
+      "end_char": 69355
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_66",
+      "text": "Điều 66. Nội\ndung quản lý nhà nước về đấu thầu",
+      "block_index": 494,
+      "start_char": 59633,
+      "heading_end_char": 59679,
+      "depth": 5,
+      "end_char": 60305
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_67",
+      "text": "Điều 67. Trách nhiệm và quyền hạn của\nChính phủ, Thủ tướng Chính phủ",
+      "block_index": 501,
+      "start_char": 60306,
+      "heading_end_char": 60374,
+      "depth": 5,
+      "end_char": 61018
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_68",
+      "text": "Điều 68. Trách nhiệm và quyền hạn của Bộ Kế hoạch và Đầu tư",
+      "block_index": 508,
+      "start_char": 61019,
+      "heading_end_char": 61078,
+      "depth": 5,
+      "end_char": 61958
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_69",
+      "text": "Điều 69. Trách nhiệm và quyền hạn của bộ, cơ quan ngang bộ và ủy ban\nnhân dân các cấp",
+      "block_index": 518,
+      "start_char": 61959,
+      "heading_end_char": 62044,
+      "depth": 5,
+      "end_char": 62827
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_70",
+      "text": "Điều 70. Xử lý tình huống trong đấu thầu",
+      "block_index": 528,
+      "start_char": 62828,
+      "heading_end_char": 62868,
+      "depth": 5,
+      "end_char": 64063
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_71",
+      "text": "Điều 71. Thanh tra đấu thầu",
+      "block_index": 539,
+      "start_char": 64064,
+      "heading_end_char": 64091,
+      "depth": 5,
+      "end_char": 64428
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_72",
+      "text": "Điều 72. Giải quyết kiến nghị trong đấu thầu",
+      "block_index": 542,
+      "start_char": 64429,
+      "heading_end_char": 64473,
+      "depth": 5,
+      "end_char": 65273
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_73",
+      "text": "Điều 73. Quy trình giải quyết kiến nghị trong đấu thầu",
+      "block_index": 546,
+      "start_char": 65274,
+      "heading_end_char": 65328,
+      "depth": 5,
+      "end_char": 68252
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_74",
+      "text": "Điều 74. Khiếu nại, tố cáo trong đấu thầu",
+      "block_index": 557,
+      "start_char": 68253,
+      "heading_end_char": 68294,
+      "depth": 5,
+      "end_char": 68429
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_75",
+      "text": "Điều 75. Xử lý vi phạm pháp luật về đấu thầu",
+      "block_index": 559,
+      "start_char": 68430,
+      "heading_end_char": 68474,
+      "depth": 5,
+      "end_char": 69355
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_6",
+      "text": "Chương 6",
+      "block_index": 567,
+      "start_char": 69356,
+      "heading_end_char": 69364,
+      "depth": 2,
+      "end_char": 69364
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_6_name",
+      "text": "ĐIỀU KHOẢN\nTHI HÀNH",
+      "block_index": 568,
+      "start_char": 69365,
+      "heading_end_char": 69384,
+      "depth": 2,
+      "end_char": 69714
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_76",
+      "text": "Điều 76. Hướng dẫn thi hành",
+      "block_index": 569,
+      "start_char": 69385,
+      "heading_end_char": 69412,
+      "depth": 5,
+      "end_char": 69472
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_77",
+      "text": "Điều 77. Hiệu\nlực thi hành",
+      "block_index": 571,
+      "start_char": 69473,
+      "heading_end_char": 69499,
+      "depth": 5,
+      "end_char": 69714
+    }
+  ],
+  "structure_map_json": [
+    {
+      "role": "chapter",
+      "anchor": "chuong_1",
+      "text": "Chương 1",
+      "depth": 2,
+      "start_char": 498,
+      "end_char": 506
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_1_name",
+      "text": "NHỮNG QUY ĐỊNH CHUNG",
+      "depth": 2,
+      "start_char": 507,
+      "end_char": 23157
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_1",
+      "text": "Điều 1. Phạm vi điều chỉnh",
+      "depth": 5,
+      "start_char": 528,
+      "end_char": 1623
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_2",
+      "text": "Điều 2. Đối tượng áp dụng",
+      "depth": 5,
+      "start_char": 1624,
+      "end_char": 1997
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_3",
+      "text": "Điều 3. Áp dụng Luật đấu thầu, pháp luật có liên quan, điều ước quốc\ntế, thỏa thuận quốc tế",
+      "depth": 5,
+      "start_char": 1998,
+      "end_char": 2590
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_4",
+      "text": "Điều 4. Giải thích từ ngữ",
+      "depth": 5,
+      "start_char": 2591,
+      "end_char": 10280
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_5",
+      "text": "Điều 5.\nThông tin về đấu thầu",
+      "depth": 5,
+      "start_char": 10281,
+      "end_char": 11122
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_6",
+      "text": "Điều 6. Kế hoạch đấu thầu",
+      "depth": 5,
+      "start_char": 11123,
+      "end_char": 12414
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_7",
+      "text": "Điều 7. Tư cách hợp lệ của nhà thầu là tổ chức",
+      "depth": 5,
+      "start_char": 12415,
+      "end_char": 13092
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_8",
+      "text": "Điều 8. Tư\ncách hợp lệ của nhà thầu là cá nhân",
+      "depth": 5,
+      "start_char": 13093,
+      "end_char": 13440
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_9",
+      "text": "Điều 9. Yêu\ncầu đối với bên mời thầu và tổ chuyên gia đấu thầu",
+      "depth": 5,
+      "start_char": 13441,
+      "end_char": 15114
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_10",
+      "text": "Điều 10. Điều kiện tham gia đấu thầu đối với một gói thầu",
+      "depth": 5,
+      "start_char": 15115,
+      "end_char": 15817
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_11",
+      "text": "Điều 11. Bảo đảm cạnh tranh trong đấu thầu",
+      "depth": 5,
+      "start_char": 15818,
+      "end_char": 17032
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_12",
+      "text": "Điều 12. Các hành vi bị cấm trong đấu thầu",
+      "depth": 5,
+      "start_char": 17033,
+      "end_char": 20716
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_13",
+      "text": "Điều 13. Đấu thầu quốc tế",
+      "depth": 5,
+      "start_char": 20717,
+      "end_char": 21561
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_14",
+      "text": "Điều 14. Ưu đãi trong đấu thầu quốc tế",
+      "depth": 5,
+      "start_char": 21562,
+      "end_char": 22164
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_15",
+      "text": "Điều 15. Đồng tiền dự thầu",
+      "depth": 5,
+      "start_char": 22165,
+      "end_char": 22566
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_16",
+      "text": "Điều 16. Ngôn ngữ trong đấu thầu",
+      "depth": 5,
+      "start_char": 22567,
+      "end_char": 22805
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_17",
+      "text": "Điều 17. Chi phí trong đấu thầu",
+      "depth": 5,
+      "start_char": 22806,
+      "end_char": 23157
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_2",
+      "text": "Chương 2",
+      "depth": 2,
+      "start_char": 23158,
+      "end_char": 23166
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_2",
+      "text": "LỰA CHỌN NHÀ\nTHẦU",
+      "depth": 2,
+      "start_char": 23167,
+      "end_char": 47274
+    },
+    {
+      "role": "section",
+      "anchor": "muc_1",
+      "text": "Mục 1: HÌNH THỨC LỰA CHỌN NHÀ THẦU",
+      "depth": 3,
+      "start_char": 23185,
+      "end_char": 28224
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_18",
+      "text": "Điều 18. Đấu thầu rộng rãi",
+      "depth": 5,
+      "start_char": 23220,
+      "end_char": 23954
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_19",
+      "text": "Điều 19. Đấu thầu hạn chế",
+      "depth": 5,
+      "start_char": 23955,
+      "end_char": 24628
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_20",
+      "text": "Điều 20. Chỉ định thầu",
+      "depth": 5,
+      "start_char": 24629,
+      "end_char": 26330
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_21",
+      "text": "Điều 21. Mua sắm trực tiếp",
+      "depth": 5,
+      "start_char": 26331,
+      "end_char": 26905
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_22",
+      "text": "Điều 22. Chào hàng cạnh tranh trong mua sắm hàng hóa",
+      "depth": 5,
+      "start_char": 26906,
+      "end_char": 27489
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_23",
+      "text": "Điều 23. Tự thực hiện",
+      "depth": 5,
+      "start_char": 27490,
+      "end_char": 27870
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_24",
+      "text": "Điều 24. Lựa chọn nhà thầu trong trường hợp đặc biệt",
+      "depth": 5,
+      "start_char": 27871,
+      "end_char": 28224
+    },
+    {
+      "role": "section",
+      "anchor": "muc_2",
+      "text": "Mục 2: QUY ĐỊNH CHUNG VỀ ĐẤU THẦU",
+      "depth": 3,
+      "start_char": 28225,
+      "end_char": 36828
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_25",
+      "text": "Điều 25. Điều kiện phát hành hồ sơ mời thầu",
+      "depth": 5,
+      "start_char": 28259,
+      "end_char": 28557
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_26",
+      "text": "Điều 26.\nPhương thức đấu thầu",
+      "depth": 5,
+      "start_char": 28558,
+      "end_char": 30243
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_27",
+      "text": "Điều 27. Bảo đảm dự thầu",
+      "depth": 5,
+      "start_char": 30244,
+      "end_char": 32057
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_28",
+      "text": "Điều 28. Nguyên tắc đánh giá hồ sơ dự thầu",
+      "depth": 5,
+      "start_char": 32058,
+      "end_char": 32589
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_29",
+      "text": "Điều 29. Phương pháp đánh giá hồ sơ dự thầu",
+      "depth": 5,
+      "start_char": 32590,
+      "end_char": 34914
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_30",
+      "text": "Điều 30. Đấu thầu qua mạng",
+      "depth": 5,
+      "start_char": 34915,
+      "end_char": 35348
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_31",
+      "text": "Điều 31. Quy định về thời gian trong đấu thầu",
+      "depth": 5,
+      "start_char": 35349,
+      "end_char": 36828
+    },
+    {
+      "role": "section",
+      "anchor": "muc_3",
+      "text": "Mục 3: TRÌNH TỰ THỰC HIỆN ĐẤU THẦU",
+      "depth": 3,
+      "start_char": 36829,
+      "end_char": 45391
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_32",
+      "text": "Điều 32. Chuẩn bị đấu thầu",
+      "depth": 5,
+      "start_char": 36864,
+      "end_char": 39073
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_33",
+      "text": "Điều 33. Tổ chức đấu thầu",
+      "depth": 5,
+      "start_char": 39074,
+      "end_char": 40035
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_34",
+      "text": "Điều 34. Làm rõ hồ sơ mời thầu",
+      "depth": 5,
+      "start_char": 40036,
+      "end_char": 40717
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_35",
+      "text": "Điều 35. Trình tự đánh giá hồ sơ dự thầu",
+      "depth": 5,
+      "start_char": 40718,
+      "end_char": 41471
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_36",
+      "text": "Điều 36. Làm rõ hồ sơ dự thầu",
+      "depth": 5,
+      "start_char": 41472,
+      "end_char": 42109
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_37",
+      "text": "Điều 37. Xét duyệt trúng thầu đối với đấu thầu cung cấp dịch vụ tư vấn",
+      "depth": 5,
+      "start_char": 42110,
+      "end_char": 42627
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_38",
+      "text": "Điều 38. Xét duyệt trúng thầu đối với đấu thầu mua sắm hàng hóa, xây\nlắp và EPC",
+      "depth": 5,
+      "start_char": 42628,
+      "end_char": 43172
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_39",
+      "text": "Điều 39. Trình duyệt và thẩm định kết quả đấu thầu",
+      "depth": 5,
+      "start_char": 43173,
+      "end_char": 43577
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_40",
+      "text": "Điều 40. Phê duyệt kết quả đấu thầu",
+      "depth": 5,
+      "start_char": 43578,
+      "end_char": 44217
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_41",
+      "text": "Điều 41. Thông báo kết quả đấu thầu",
+      "depth": 5,
+      "start_char": 44218,
+      "end_char": 44481
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_42",
+      "text": "Điều 42.\nThương thảo, hoàn thiện hợp đồng và ký kết hợp đồng",
+      "depth": 5,
+      "start_char": 44482,
+      "end_char": 45391
+    },
+    {
+      "role": "section",
+      "anchor": "muc_4",
+      "text": "Mục 4: HỦY ĐẤU THẦU VÀ LOẠI BỎ HỒ SƠ DỰ THẦU",
+      "depth": 3,
+      "start_char": 45392,
+      "end_char": 47274
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_43",
+      "text": "Điều 43. Hủy đấu thầu",
+      "depth": 5,
+      "start_char": 45437,
+      "end_char": 46001
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_44",
+      "text": "Điều 44.\nTrách nhiệm tài chính khi huỷ đấu thầu",
+      "depth": 5,
+      "start_char": 46002,
+      "end_char": 46797
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_45",
+      "text": "Điều 45. Loại\nbỏ hồ sơ dự thầu",
+      "depth": 5,
+      "start_char": 46798,
+      "end_char": 47274
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_3",
+      "text": "Chương 3",
+      "depth": 2,
+      "start_char": 47275,
+      "end_char": 47283
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_3",
+      "text": "HỢP ĐỒNG",
+      "depth": 2,
+      "start_char": 47284,
+      "end_char": 55157
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_46",
+      "text": "Điều 46.\nNguyên tắc xây dựng hợp đồng",
+      "depth": 5,
+      "start_char": 47293,
+      "end_char": 47847
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_47",
+      "text": "Điều 47. Nội dung của hợp đồng",
+      "depth": 5,
+      "start_char": 47848,
+      "end_char": 48353
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_48",
+      "text": "Điều 48. Hình thức hợp đồng",
+      "depth": 5,
+      "start_char": 48354,
+      "end_char": 48495
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_49",
+      "text": "Điều 49. Hình thức trọn gói",
+      "depth": 5,
+      "start_char": 48496,
+      "end_char": 48817
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_50",
+      "text": "Điều 50. Hình thức theo đơn giá",
+      "depth": 5,
+      "start_char": 48818,
+      "end_char": 49174
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_51",
+      "text": "Điều 51. Hình thức theo thời gian",
+      "depth": 5,
+      "start_char": 49175,
+      "end_char": 49575
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_52",
+      "text": "Điều 52. Hình thức theo tỷ lệ phần trăm",
+      "depth": 5,
+      "start_char": 49576,
+      "end_char": 49998
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_53",
+      "text": "Điều 53. Nhiều hợp đồng bộ phận trong một hợp đồng chung",
+      "depth": 5,
+      "start_char": 49999,
+      "end_char": 50263
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_54",
+      "text": "Điều 54. Ký kết hợp đồng",
+      "depth": 5,
+      "start_char": 50264,
+      "end_char": 50843
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_55",
+      "text": "Điều 55. Bảo đảm thực hiện hợp đồng",
+      "depth": 5,
+      "start_char": 50844,
+      "end_char": 51593
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_56",
+      "text": "Điều 56. Bảo hành",
+      "depth": 5,
+      "start_char": 51594,
+      "end_char": 51929
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_57",
+      "text": "Điều 57. Điều chỉnh hợp đồng",
+      "depth": 5,
+      "start_char": 51930,
+      "end_char": 53461
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_58",
+      "text": "Điều 58. Thanh toán hợp đồng",
+      "depth": 5,
+      "start_char": 53462,
+      "end_char": 53614
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_59",
+      "text": "Điều 59. Giám sát thực hiện, nghiệm thu, thanh lý hợp đồng",
+      "depth": 5,
+      "start_char": 53615,
+      "end_char": 55157
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_4",
+      "text": "Chương 4",
+      "depth": 2,
+      "start_char": 55158,
+      "end_char": 55166
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_4_name",
+      "text": "QUYỀN VÀ NGHĨA VỤ\nCỦA CÁC BÊN TRONG ĐẤU THẦU",
+      "depth": 2,
+      "start_char": 55167,
+      "end_char": 59596
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_60",
+      "text": "Điều 60. Trách nhiệm của người có thẩm quyền",
+      "depth": 5,
+      "start_char": 55212,
+      "end_char": 55683
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_61",
+      "text": "Điều 61.\nQuyền và nghĩa vụ của chủ đầu tư",
+      "depth": 5,
+      "start_char": 55684,
+      "end_char": 56850
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_62",
+      "text": "Điều 62.\nQuyền và nghĩa vụ của bên mời thầu",
+      "depth": 5,
+      "start_char": 56851,
+      "end_char": 57922
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_63",
+      "text": "Điều 63.\nQuyền và nghĩa vụ của tổ chuyên gia đấu thầu",
+      "depth": 5,
+      "start_char": 57923,
+      "end_char": 58500
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_64",
+      "text": "Điều 64.\nQuyền và nghĩa vụ của nhà thầu",
+      "depth": 5,
+      "start_char": 58501,
+      "end_char": 59085
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_65",
+      "text": "Điều 65.\nQuyền và nghĩa vụ của cơ quan, tổ chức thẩm định",
+      "depth": 5,
+      "start_char": 59086,
+      "end_char": 59596
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_5",
+      "text": "Chương 5",
+      "depth": 2,
+      "start_char": 59597,
+      "end_char": 59605
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_5",
+      "text": "QUẢN LÝ HOẠT ĐỘNG ĐẤU THẦU",
+      "depth": 2,
+      "start_char": 59606,
+      "end_char": 69355
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_66",
+      "text": "Điều 66. Nội\ndung quản lý nhà nước về đấu thầu",
+      "depth": 5,
+      "start_char": 59633,
+      "end_char": 60305
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_67",
+      "text": "Điều 67. Trách nhiệm và quyền hạn của\nChính phủ, Thủ tướng Chính phủ",
+      "depth": 5,
+      "start_char": 60306,
+      "end_char": 61018
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_68",
+      "text": "Điều 68. Trách nhiệm và quyền hạn của Bộ Kế hoạch và Đầu tư",
+      "depth": 5,
+      "start_char": 61019,
+      "end_char": 61958
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_69",
+      "text": "Điều 69. Trách nhiệm và quyền hạn của bộ, cơ quan ngang bộ và ủy ban\nnhân dân các cấp",
+      "depth": 5,
+      "start_char": 61959,
+      "end_char": 62827
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_70",
+      "text": "Điều 70. Xử lý tình huống trong đấu thầu",
+      "depth": 5,
+      "start_char": 62828,
+      "end_char": 64063
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_71",
+      "text": "Điều 71. Thanh tra đấu thầu",
+      "depth": 5,
+      "start_char": 64064,
+      "end_char": 64428
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_72",
+      "text": "Điều 72. Giải quyết kiến nghị trong đấu thầu",
+      "depth": 5,
+      "start_char": 64429,
+      "end_char": 65273
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_73",
+      "text": "Điều 73. Quy trình giải quyết kiến nghị trong đấu thầu",
+      "depth": 5,
+      "start_char": 65274,
+      "end_char": 68252
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_74",
+      "text": "Điều 74. Khiếu nại, tố cáo trong đấu thầu",
+      "depth": 5,
+      "start_char": 68253,
+      "end_char": 68429
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_75",
+      "text": "Điều 75. Xử lý vi phạm pháp luật về đấu thầu",
+      "depth": 5,
+      "start_char": 68430,
+      "end_char": 69355
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_6",
+      "text": "Chương 6",
+      "depth": 2,
+      "start_char": 69356,
+      "end_char": 69364
+    },
+    {
+      "role": "chapter",
+      "anchor": "chuong_6_name",
+      "text": "ĐIỀU KHOẢN\nTHI HÀNH",
+      "depth": 2,
+      "start_char": 69365,
+      "end_char": 69714
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_76",
+      "text": "Điều 76. Hướng dẫn thi hành",
+      "depth": 5,
+      "start_char": 69385,
+      "end_char": 69472
+    },
+    {
+      "role": "article",
+      "anchor": "dieu_77",
+      "text": "Điều 77. Hiệu\nlực thi hành",
+      "depth": 5,
+      "start_char": 69473,
+      "end_char": 69714
+    }
+  ],
+  "link_downloads_json": [
+    {
+      "Name": "Tải Văn bản tiếng Việt",
+      "Url": "0"
+    },
+    {
+      "Name": "Tải Văn bản tiếng Anh",
+      "Url": "0"
+    },
+    {
+      "Name": "Tải Văn bản gốc",
+      "Url": "0"
+    }
+  ],
+  "link_scans_json": [
+    "0"
+  ],
+  "related_replacements_json": "[{\"LawID\":215838,\"LawTitle\":\"Luật đấu thầu 2013\",\"R_LawID\":6915,\"R_LawTitle\":\"Luật Đấu thầu 2005\",\"Effectless_ID\":63475}]",
+  "related_effect_json": "[]",
+  "related_content_json": "[]"
+}

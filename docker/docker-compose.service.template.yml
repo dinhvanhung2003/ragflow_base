@@ -1,0 +1,181 @@
+# ============================================================================
+# SERVICE DOCKER COMPOSE TEMPLATE
+# ============================================================================
+# This is a template for running individual services (ingest/retrieval)
+# while connecting to shared services.
+#
+# Copy this file to each split service repository as:
+# - docker-compose.service.yml (for service-specific deployment)
+#
+# Usage (for ingest service as example):
+#   docker compose -f docker-compose.ingest.yml --env-file .env up -d
+#
+# Note: This assumes shared services are running either:
+#   1. On the same Docker network (if all services use same network)
+#   2. On localhost (if using host networking or exposed ports)
+#   3. On a remote server (configure SHARED_SERVICES_HOST in .env)
+# ============================================================================
+
+version: '3.9'
+
+# Define networks
+networks:
+  # Use host network if services are on same machine
+  # host:
+  #   driver: host
+  
+  # Or use default bridge network if services are remote
+  default:
+    driver: bridge
+
+services:
+  # ============================================================================
+  # INGEST SERVICE EXAMPLE
+  # ============================================================================
+  # Uncomment this section if this is the ingest service repository
+  
+  ingest:
+    # image: ragflow-ingest:latest  # Use if you have a pre-built image
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ragflow-ingest-service
+    ports:
+      - "${INGEST_SERVICE_PORT:-9383}:9383"
+    environment:
+      - PYTHONPATH=/ragflow
+      - PYTHONUNBUFFERED=1
+      - MYSQL_HOST=${MYSQL_HOST}
+      - MYSQL_PORT=${MYSQL_PORT}
+      - MYSQL_PASSWORD=${MYSQL_PASSWORD}
+      - MYSQL_DBNAME=${MYSQL_DBNAME}
+      - REDIS_HOST=${REDIS_HOST}
+      - REDIS_PORT=${REDIS_PORT}
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - MINIO_HOST=${MINIO_HOST}
+      - MINIO_PORT=${MINIO_PORT}
+      - MINIO_USER=${MINIO_USER}
+      - MINIO_PASSWORD=${MINIO_PASSWORD}
+      - DOC_ENGINE=${DOC_ENGINE}
+      - ES_HOST=${ES_HOST}
+      - ES_PORT=${ES_PORT}
+      - ELASTIC_PASSWORD=${ELASTIC_PASSWORD}
+      - INFINITY_HOST=${INFINITY_HOST}
+      - INFINITY_HTTP_PORT=${INFINITY_HTTP_PORT}
+      - INFINITY_THRIFT_PORT=${INFINITY_THRIFT_PORT}
+      - TEI_HOST=${TEI_HOST}
+      - TEI_PORT=${TEI_PORT}
+      - RAGFLOW_TRACE_INGEST=${RAGFLOW_TRACE_INGEST:-0}
+      - RAGFLOW_TRACE_MAX_CHUNKS=${RAGFLOW_TRACE_MAX_CHUNKS:-100}
+      - TZ=${TZ}
+    volumes:
+      - ./logs:/ragflow/logs
+      # Mount source code for development
+      # - ./api:/ragflow/api
+      # - ./rag:/ragflow/rag
+      # - ./common:/ragflow/common
+      # - ./deepdoc:/ragflow/deepdoc
+      # - ./agent:/ragflow/agent
+    env_file: .env
+    restart: unless-stopped
+    # Network settings
+    # networks:
+    #   - default
+    # If services are on different machines and you need to access via host:
+    # extra_hosts:
+    #   - "shared-services:${SHARED_SERVICES_HOST}"
+    
+    # Health check
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9383/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    depends_on:
+      # Only add this if shared services are in the same compose file
+      # - mysql
+      # - redis
+      # - minio
+      # Otherwise, ensure shared services are running first
+      
+  # ============================================================================
+  # RETRIEVAL SERVICE EXAMPLE
+  # ============================================================================
+  # Uncomment this section if this is the retrieval service repository
+  
+  retrieval:
+    # image: ragflow-retrieval:latest  # Use if you have a pre-built image
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ragflow-retrieval-service
+    ports:
+      - "${RETRIEVAL_SERVICE_PORT:-9380}:9380"
+    environment:
+      - PYTHONPATH=/ragflow
+      - PYTHONUNBUFFERED=1
+      - MYSQL_HOST=${MYSQL_HOST}
+      - MYSQL_PORT=${MYSQL_PORT}
+      - MYSQL_PASSWORD=${MYSQL_PASSWORD}
+      - MYSQL_DBNAME=${MYSQL_DBNAME}
+      - REDIS_HOST=${REDIS_HOST}
+      - REDIS_PORT=${REDIS_PORT}
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - MINIO_HOST=${MINIO_HOST}
+      - MINIO_PORT=${MINIO_PORT}
+      - MINIO_USER=${MINIO_USER}
+      - MINIO_PASSWORD=${MINIO_PASSWORD}
+      - DOC_ENGINE=${DOC_ENGINE}
+      - ES_HOST=${ES_HOST}
+      - ES_PORT=${ES_PORT}
+      - ELASTIC_PASSWORD=${ELASTIC_PASSWORD}
+      - INFINITY_HOST=${INFINITY_HOST}
+      - INFINITY_HTTP_PORT=${INFINITY_HTTP_PORT}
+      - INFINITY_THRIFT_PORT=${INFINITY_THRIFT_PORT}
+      - TEI_HOST=${TEI_HOST}
+      - TEI_PORT=${TEI_PORT}
+      - RAGFLOW_TRACE_RETRIEVAL=${RAGFLOW_TRACE_RETRIEVAL:-0}
+      - RAGFLOW_TRACE_MAX_ITEMS=${RAGFLOW_TRACE_MAX_ITEMS:-100}
+      - TZ=${TZ}
+    volumes:
+      - ./logs:/ragflow/logs
+      # Mount source code for development
+      # - ./api:/ragflow/api
+      # - ./rag:/ragflow/rag
+      # - ./common:/ragflow/common
+      # - ./deepdoc:/ragflow/deepdoc
+      # - ./agent:/ragflow/agent
+    env_file: .env
+    restart: unless-stopped
+    # Network settings
+    # networks:
+    #   - default
+    # If services are on different machines and you need to access via host:
+    # extra_hosts:
+    #   - "shared-services:${SHARED_SERVICES_HOST}"
+    
+    # Health check
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9380/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    depends_on:
+      # Only add this if shared services are in the same compose file
+      # - mysql
+      # - redis
+      # - minio
+      # Otherwise, ensure shared services are running first
+
+# Uncomment the services section below if you want to include shared services
+# in the same compose file (not recommended, use docker-compose-shared.yml instead)
+#
+# services:
+#   mysql:
+#     # ... mysql configuration ...
+#   redis:
+#     # ... redis configuration ...
+#   minio:
+#     # ... minio configuration ...

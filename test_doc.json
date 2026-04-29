@@ -1,0 +1,65 @@
+{
+  "law_id": 2309,
+  "title": "Luật Ký kết, gia nhập và thực hiện điều ước quốc tế 2005",
+  "friendly_url": null,
+  "document_number": "41/2005/QH11",
+  "law_type": "Luật",
+  "law_type_id": 10,
+  "law_field": "Lĩnh vực khác",
+  "law_fields_json": null,
+  "field_ids_json": null,
+  "organ": "Quốc hội",
+  "organ_ids_json": null,
+  "signer": "Nguyễn Văn An",
+  "signer_ids_json": null,
+  "issue_date": null,
+  "issue_date_text": "14/06/2005",
+  "effective_date": null,
+  "effective_date_text": "Đã biết",
+  "effectless_date": null,
+  "effectless_date_text": "Đã biết",
+  "gazette_date": null,
+  "gazette_date_text": "17/07/2005",
+  "gazette_number": "Số 19",
+  "effect_status": 2,
+  "effect_status_text": null,
+  "tinh_trang_text": null,
+  "effect_note": "",
+  "keyword": "LuậtQuốc hội,Luật Ký kết điều ước quốc tế,Ký kết Điều ước quốc tế,Thực hiện Điều ước quốc tế,Gia nhập điều ước quốc tế,Bảo lưu Điều ước quốc tế,Điều ước quốc tế,Tổ chức quốc tế,41/2005/QH11",
+  "language": "VN",
+  "is_complete": 1,
+  "is_translated": 1,
+  "is_has_scan": 1,
+  "is_muc_luc_vn": 1,
+  "is_muc_luc_en": 1,
+  "has_download_vn": null,
+  "has_download_en": null,
+  "has_download_pdf_or_original": null,
+  "document_url": "/van-ban/Luat-Ky-ket-gia-nhap-va-thuc-hien-dieu-uoc-quoc-te-2005-41-2005-QH11-2309.html",
+  "document_url_tvpl": "https://thuvienphapluat.vn/van-ban/Linh-vuc-khac/Luat-Ky-ket-gia-nhap-va-thuc-hien-dieu-uoc-quoc-te-2005-41-2005-QH11-2309.aspx",
+  "law_id_vn": 2309,
+  "law_id_en": 116832,
+  "content_text_path": "text/0002/2309.txt.gz",
+  "outline_json": null,
+  "structure_map_json": null,
+  "link_downloads_json": [
+    {
+      "Name": "Tải Văn bản tiếng Việt",
+      "Url": "0"
+    },
+    {
+      "Name": "Tải Văn bản tiếng Anh",
+      "Url": "0"
+    },
+    {
+      "Name": "Tải Văn bản gốc",
+      "Url": "0"
+    }
+  ],
+  "link_scans_json": [
+    "0"
+  ],
+  "related_replacements_json": "[{\"LawID\":2309,\"LawTitle\":\"Luật Ký kết, gia nhập và thực hiện điều ước quốc tế 2005\",\"R_LawID\":41944,\"R_LawTitle\":\"Pháp lệnh ký kết và thực hiện Điều ước quốc tế năm 1998\",\"Effectless_ID\":2063},{\"LawID\":303284,\"LawTitle\":\"Luật điều ước quốc tế 2016\",\"R_LawID\":2309,\"R_LawTitle\":\"Luật Ký kết, gia nhập và thực hiện điều ước quốc tế 2005\",\"Effectless_ID\":109379}]",
+  "related_effect_json": "[]",
+  "related_content_json": "[]"
+}

@@ -1,0 +1,16 @@
+services:
+  ragflow-frontend:
+    build:
+      context: ../../
+      dockerfile: split-repos/frontend/Dockerfile
+    container_name: ragflow-frontend
+    ports:
+      - "80:80"
+    networks:
+      - ragflow-shared-network
+    restart: unless-stopped
+
+networks:
+  ragflow-shared-network:
+    external: true
+    name: ragflow-shared-network
